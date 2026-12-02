@@ -2,7 +2,7 @@ name: ykraft-landing
 
 services:
   web:
-    image: docker.io/yaroslav232323/ykraft-landing:${IMAGE_TAG:-1.0.0-rc1}
+    image: docker.io/ykraft/ykraft-landing:${IMAGE_TAG:-1.0.0-rc1}
     ports:
       - "${PORT:-3000}:3000"
     environment:

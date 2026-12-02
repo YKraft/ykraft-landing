@@ -8,7 +8,7 @@ markdown pages and a theme system — all with **no database**: every page,
 form and setting is a JSON document under `./data`, so your whole site is
 one directory you can back up and move. One container, one admin password,
 your own server. The public Docker image lives at
-`docker.io/yaroslav232323/ykraft-landing`.
+`docker.io/ykraft/ykraft-landing`.
 
 ## Install
 
@@ -86,7 +86,7 @@ automatically). `install.sh` writes and fills it for you.
 ## Upgrading
 
 Set the new tag in `.env` (find available tags on
-<https://hub.docker.com/r/yaroslav232323/ykraft-landing/tags>) and pull +
+<https://hub.docker.com/r/ykraft/ykraft-landing/tags>) and pull +
 restart:
 
 ```bash
