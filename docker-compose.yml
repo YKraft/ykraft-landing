@@ -1,0 +1,23 @@
+name: ykraft-landing
+
+services:
+  web:
+    image: docker.io/yaroslav232323/ykraft-landing:${IMAGE_TAG:-1.0.0-rc1}
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?set ADMIN_PASSWORD}
+      SESSION_SECRET: ${SESSION_SECRET:?set SESSION_SECRET}
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:-}
+      SECRETS_KEY: ${SECRETS_KEY:-}
+      TRUST_PROXY_HOPS: ${TRUST_PROXY_HOPS:-0}
+      LICENSE_KEY: ${LICENSE_KEY:-}
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3000/').then(r=>process.exit(r.status<500?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
