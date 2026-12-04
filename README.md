@@ -56,7 +56,7 @@ automatically). `install.sh` writes and fills it for you.
 | `SESSION_SECRET` | yes | HMAC key for the session cookie, min 32 chars (`openssl rand -hex 32`); the server refuses to start without it. **install.sh generates it automatically**; set one yourself for manual installs. |
 | `SECRETS_KEY` | once a credential is stored | encrypts the SMTP password / AI provider keys kept in `data/settings.json` (`openssl rand -hex 32`). A fresh install runs without it; **install.sh pre-generates one**. Keep it out of whatever backs up `./data`. |
 | `PORT` | no | host port the site is published on (default `3000`). |
-| `IMAGE_TAG` | no | Docker Hub tag to deploy (default `1.0.0-rc1`). |
+| `IMAGE_TAG` | no | Docker Hub tag to deploy (default `1.0.0`). |
 | `PUBLIC_ORIGIN` | no | the site's public URL when it is served behind a domain / reverse proxy (e.g. `https://landing.example.com`). |
 | `TRUST_PROXY_HOPS` | no | how many reverse proxies sit in front of the app; set `1` behind a single nginx/Traefik/Caddy (default `0` = do not trust `X-Forwarded-For`). |
 | `LICENSE_KEY` | no | a commercial license key; you can also activate it later in the editor (Settings → License). |
