@@ -15,7 +15,7 @@ CR=$'\r'
 SCRIPT_NAME=${0##*/}
 
 COMPOSE_URL="https://raw.githubusercontent.com/YKraft/ykraft-landing/main/docker-compose.yml"
-REGISTRY_IMAGE_DEFAULT="docker.io/ykraft/ykraft-landing:1.0.0"
+REGISTRY_IMAGE_DEFAULT="docker.io/ykraft/ykraft-landing:1.0.1"
 
 die() {
   printf '%s: error: %s\n' "$SCRIPT_NAME" "$*" >&2
