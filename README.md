@@ -75,7 +75,9 @@ automatically). `install.sh` writes and fills it for you.
   badge and unlocks the custom theme editor; keys are verified offline, can
   be bound to your domain, and have an expiry date.
 - You own your content — everything you build lives in `./data` of your
-  installation.
+  installation, and every form submission can be piped to your own
+  database, CRM or sheet via signed webhooks (no database to run —
+  that is the point).
 
 ## Support
 
